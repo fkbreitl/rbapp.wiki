@@ -22,4 +22,8 @@ b) Lade die Playlist herunterladen mit
 
 c) Importiere die Tracks in rekordbox
 
+<img widthalt="rb1" src="https://github.com/user-attachments/assets/d08fee3b-d572-4c37-9566-3edda1b83c35" />
+
+`Album Cover > Datei > Ordner hinzufügen`
+
 d) Playlist sortieren, abspielen und mixen
