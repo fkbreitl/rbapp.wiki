@@ -45,16 +45,16 @@ d) Erstelle Playlist
 `rekordbox > Sammlung > Wiedergabeliste (oben rechts) > Tracks auswählen >
 Wiedergabelist auswählen oder erstellen > hinzufügen`
 
-e) Playlist organisieren
-
-<img width="600" alt="rb5-small" src="https://github.com/user-attachments/assets/b8252817-b384-4ef0-9fec-5566a0d4f51c" />
-
-<!--img width="800" alt="rb5" src="https://github.com/user-attachments/assets/d20c748f-b7af-49eb-913b-f647f213b17a" /-->
-
-`rekordbox > Wiedergabelisten > Wiederliste > … Menü`
+e) Playlist sortieren
 
 <img width="600" alt="rb6-small" src="https://github.com/user-attachments/assets/529dfb55-46fd-45fe-8d93-11e08285b4fe" />
 
 <!--img width="800" alt="rb6" src="https://github.com/user-attachments/assets/368d2052-ec63-4882-99d7-396bed42513d" /-->
 
-f) Playlist sortieren, abspielen und mixen
+`rekordbox > Wiedergabelisten > Wiederliste > … Menü`
+
+<img width="600" alt="rb5-small" src="https://github.com/user-attachments/assets/b8252817-b384-4ef0-9fec-5566a0d4f51c" />
+
+<!--img width="800" alt="rb5" src="https://github.com/user-attachments/assets/d20c748f-b7af-49eb-913b-f647f213b17a" /-->
+
+f) Playlist abspielen und mixen
