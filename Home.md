@@ -1,22 +1,25 @@
-# rekordbox – DJ‐App & Mixer
+# Anleitung
 
-[AlphaTheta Corporation - https://rekordbox.com/de/feature/mobile/](https://rekordbox.com/de/feature/mobile/) <img height=50 alt="image" src="https://github.com/user-attachments/assets/db8e8bae-578e-469c-9b69-7e554626cfb7"/>
+### 1. Installation folgender App aus dem Play Store / App Store:
 
+[rekordbox – DJ‐App & Mixer (AlphaTheta Corporation)](https://rekordbox.com/de/feature/mobile/)
 
-Installiere die App aus dem Play Store / App Store
+### 2. Einführungs-Video
 
-Einführungs-Video: [https://youtu.be/GpKc4zYBj3U](https://youtu.be/GpKc4zYBj3U)
+[https://youtu.be/GpKc4zYBj3U](https://youtu.be/GpKc4zYBj3U)
 
-1. Erste Schritte für Anfänger:
+### 3. Erste Schritte (Anfänger)
 
 [https://wearecrossfader.co.uk/blog/how-to-dj-with-your-iphone/](https://wearecrossfader.co.uk/blog/how-to-dj-with-your-iphone/)
 
-2. Eigene Playlist verwenden für Fortgeschrittene:
+### 4. Eigene Playlist verwenden (Fortgeschrittene)
 
-Playlist erstellen auf Youtube (schlechter Spotify) und herunterladen von
+a) Erstelle Playlist auf Youtube (schlechter Spotify)
+
+b) Lade die Playlist herunterladen mit
 * Youtube: [y2down](https://y2down.cc/)[.](https://y2down.cc/)[cc](https://y2down.cc/), [savefrom](https://github.com/fkbreitl/rbapp/wiki/Home/savefrom.net)[.](https://github.com/fkbreitl/rbapp/wiki/Home/savefrom.net)[net](https://github.com/fkbreitl/rbapp/wiki/Home/savefrom.net)
 * Spotify: [https://spotidownloader.com/](https://spotidownloader.com/)
 
-Tracks in rekordbox importieren
+c) Importiere die Tracks in rekordbox
 
-Playlist sortieren, abspielen und mixen
+d) Playlist sortieren, abspielen und mixen
