@@ -1,0 +1,1 @@
+<img height="100%" src="https://github.com/user-attachments/assets/b29da1ec-a854-4cc6-9a19-136626691aee" width="300" alt="Beschreibung der Grafik">
