@@ -8,7 +8,7 @@
 
 [https://youtu.be/GpKc4zYBj3U](https://youtu.be/GpKc4zYBj3U)
 
-### 3. Erste Schritte (Anfänger)
+### 3. Erste Schritte mit Soundcloud (Anfänger)
 
 [https://wearecrossfader.co.uk/blog/how-to-dj-with-your-iphone/](https://wearecrossfader.co.uk/blog/how-to-dj-with-your-iphone/)
 
